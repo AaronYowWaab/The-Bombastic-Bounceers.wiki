@@ -1,2 +1,2 @@
 Welcome to the The-Bombastic-Bounceers wiki!
-In this respository we have worked on a project for our ENGR114 class. We decided to do a project about the
+Our group was tasked with developing a system that would give out warnings about the temperature of an aquatic model. The tank will contain certain types of fish that can only survive at a certain temperature. The system will be designed to show a live graph of the temperature data. If the temperature exceeds a certain limit, the color of the graph will change to red, if it drops below the limit, it turns blue. It will also give warning messages for both scenarios. 
